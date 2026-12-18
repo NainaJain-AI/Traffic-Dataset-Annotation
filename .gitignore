@@ -1,0 +1,35 @@
+# Model weights (auto-downloaded by Ultralytics)
+*.pt
+models/
+
+# Raw input videos (exceed GitHub file size limits)
+raw_data/
+*.mp4
+*.MP4
+*.avi
+*.AVI
+*.mov
+*.mkv
+
+# Generated pipeline outputs (annotated videos, CSV/XML trajectories, QA frames)
+Runs/
+runs/
+
+# Jupyter & Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
